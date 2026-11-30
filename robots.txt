@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elitehosting.it/sitemap.xml

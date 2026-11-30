@@ -1,0 +1,8 @@
+ELITE HOSTING - SITO (versione 30/11/2026)
+
+File da caricare su GitHub Pages: tutto il contenuto di questa cartella
+(index.html, style.css, app.js, privacy.html, 404.html, robots.txt, sitemap.xml e la cartella img).
+
+- Modulo: collegato a Web3Forms (chiave già in app.js), le richieste arrivano a info@elitehosting.it.
+- WhatsApp e Chiama: 351 845 5026.
+- Foto di Simone e Matteo: metterle in img/ (simone.jpg, matteo.jpg) e sostituire i due riquadri in index.html (c'è un commento che indica dove).
