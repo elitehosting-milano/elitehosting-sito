@@ -23,7 +23,7 @@ var WEB3FORMS_KEY = 'a5052933-b41c-461a-ae91-7cf4cc5dcf85';
     form.querySelectorAll('input:not(.trap), select').forEach(function (el) { var ok = el.checkValidity(); el.setAttribute('aria-invalid', ok ? 'false' : 'true'); if (!ok && !first) first = el; });
     if (first) { say('Controlla i campi evidenziati: zona, nome, telefono e la casella della privacy sono necessari.'); first.focus(); return; }
     if (form.botcheck.checked) return; // trappola anti-bot
-    if (!WEB3FORMS_KEY || WEB3FORMS_KEY.indexOf('INSERISCI') === 0) { say('Modulo non ancora attivo: chiamaci o scrivici su WhatsApp al 351 845 5026.'); return; }
+    if (!WEB3FORMS_KEY || WEB3FORMS_KEY.indexOf('INSERISCI') === 0) { say('Modulo non ancora attivo: chiamaci o scrivici su WhatsApp al 351 854 5026.'); return; }
 
     var attr = {}; try { attr = JSON.parse(store.get('eh_attr') || '{}'); } catch (x) { }
     var data = {
@@ -45,7 +45,7 @@ var WEB3FORMS_KEY = 'a5052933-b41c-461a-ae91-7cf4cc5dcf85';
         document.getElementById('form-fields').hidden = true;
         var ok = document.getElementById('form-ok'); ok.hidden = false; ok.focus();
       })
-      .catch(function () { say('Non siamo riusciti a inviare la richiesta. Riprova, oppure chiamaci o scrivici su WhatsApp al 351 845 5026.'); })
+      .catch(function () { say('Non siamo riusciti a inviare la richiesta. Riprova, oppure chiamaci o scrivici su WhatsApp al 351 854 5026.'); })
       .then(function () { btn.disabled = false; btn.textContent = 'Richiamatemi'; });
   });
 })();
