@@ -44,6 +44,7 @@ var WEB3FORMS_KEY = 'a5052933-b41c-461a-ae91-7cf4cc5dcf85';
         if (!res.ok || !res.j.success) throw new Error('send');
         document.getElementById('form-fields').hidden = true;
         var ok = document.getElementById('form-ok'); ok.hidden = false; ok.focus();
+        if (window.ehTrackLead) window.ehTrackLead();
       })
       .catch(function () { say('Non siamo riusciti a inviare la richiesta. Riprova, oppure chiamaci o scrivici su WhatsApp al 351 854 5026.'); })
       .then(function () { btn.disabled = false; btn.textContent = 'Richiamatemi'; });
