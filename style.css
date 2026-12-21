@@ -172,3 +172,11 @@ h1{font-family:var(--serif);font-size:76px;line-height:1.02;color:#fff}h1 em{col
 @media (max-width:700px){.top{flex-wrap:nowrap;gap:10px}.brand{gap:10px;min-width:0}.brand img{width:40px;height:40px}.brand span{font-size:12px;letter-spacing:2px;white-space:nowrap}.top-cs{padding:8px 13px;font-size:12px;white-space:nowrap}.mmenu summary{padding:8px 12px}}
 @media (max-width:440px){.mm-txt{display:none}.mmenu summary{width:42px;height:42px;padding:0;justify-content:center}}
 @media (max-width:370px){.brand span{display:none}}
+
+/* foto team e autori */
+.tp{margin:0;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.tp img{display:block;aspect-ratio:3/4;width:100%;height:auto;object-fit:cover}
+.tp figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 14px;background:linear-gradient(to top,rgba(13,28,42,.92),rgba(13,28,42,0));color:#fff;display:flex;flex-direction:column;gap:2px;font-weight:600;font-size:16px}
+.tp figcaption small{font-weight:400;font-size:13px;color:var(--gold)}
+.author-ph{float:left;width:64px;height:64px;border-radius:50%;object-fit:cover;margin:0 16px 4px 0}
+.author:after{content:"";display:block;clear:both}
